@@ -64,7 +64,8 @@ figcaption, table caption
   @media screen and (min-width: $bp-min-md)
     padding: 20px 30px
     margin-top: -80px 
-    
+.bg-primario-p5
+  background-color: $color-primario-p5
 .bg-secundario
   background-color: $color-secundario
 .bg-secundario-s5
@@ -81,6 +82,12 @@ figcaption, table caption
 .imgw-60
   width: 60px
   margin: 0 auto
+.imgw-100
+  width: 100px
+  margin: 0 auto
+.imgw-190
+  width: 190px
+  margin: 0 auto
 
 .titulo-con-imagen
   display: flex
@@ -89,7 +96,7 @@ figcaption, table caption
 .titulo-con-imagen__fondo
   background: linear-gradient(90deg,rgba(231, 244, 246, 0.98) 0%, rgba(246, 249, 235, 1) 50%, rgba(218, 230, 179, 1) 100%)
   border-radius: 20px
-  padding: 8px 20px
+  padding: 10px 20px
   display: inline-flex
   align-items: center
 .titulo-con-imagen__imagen
@@ -133,3 +140,73 @@ figcaption, table caption
   &__tiempo
     color: $color-sistema-texto !important
 
+.slyder-f
+  align-items: center
+  border-radius: 20px
+
+  &__slyde
+    padding: 10px !important
+
+  .slyder-f__main
+    width: 70%
+
+    @media (min-width: 769px)
+      width: 80%
+
+.slyder-f__btn
+  height: 46px
+  width: 46px
+  max-width: 46px
+  background-color: $color-acento-botones
+  border-radius: 50%
+  padding: 0 !important
+  margin: 0 auto
+  .fa-chevron-left
+    font-size: 18px
+  .fa-chevron-right
+    font-size: 18px
+
+.acordion
+  .acordion__activo
+    background-color: $color-secundario-s10
+
+  .acordion__accion__btn--b
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
+
+.linea-tiempo-d
+  &__item__content
+    background-color: $color-secundario-s5
+    padding: .5rem
+  &__item--selected
+    .linea-tiempo-d__item__content
+      background-color: $color-secundario-s10
+    .linea-tiempo-d__item__number
+      color: $color-sistema-texto !important
+  &__item__number
+    background-color: $color-secundario-s5
+
+.cursor-pointer.crd_hover_txt
+  cursor: pointer
+.crd_hover_txt
+  position: relative  
+  padding: 0 !important
+  overflow: hidden !important  
+  &:hover    
+    .crd_hover_txt--body   
+      transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1) 
+      transform: translateY(0)
+
+  .crd_hover_txt--body
+    position: absolute
+    padding: 1.5rem
+    bottom: 0    
+    transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1)
+    transform: translateY(calc( 100% - 3.85rem ))
+    background-color: $color-primario-p10
+    p
+      font-size: 0.9em
+  @media (min-width:1200px) and (max-width:1400px)  
+    .crd_hover_txt--body
+      p
+        font-size: 0.85em
