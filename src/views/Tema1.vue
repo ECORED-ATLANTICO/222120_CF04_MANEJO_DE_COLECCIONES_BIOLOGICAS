@@ -7,7 +7,7 @@
         span 1
       h1 Identificación y catalogación de especímenes biológicos 
       
-    img(data-aos="fade-up")(src="@/assets/curso/tema1/1.png", alt="")
+    img(data-aos="fade-up", src="@/assets/curso/tema1/1.png", alt="")
     .row.justify-content-center.z-2
       .col-lg-10.p-4(data-aos="fade-down")
         div.banner-text.shadow

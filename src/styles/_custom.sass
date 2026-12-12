@@ -79,18 +79,39 @@ figcaption, table caption
   background-color: $color-terciario
 .bg-botones
   background-color: $color-acento-botones
+.bg-botones-a5
+  background-color: $color-acento-botones-a5
+.bg-terciario-t5
+  background-color: $color-terciario-t5
+.bg-contenido-a5
+  background-color: $color-acento-contenido-a5
 .bg-grad-sec-cont
   background: linear-gradient(90deg, rgba(231, 244, 246, 0.98) 0%, rgba(253, 235, 245, 1) 100%)
 
 .imgw-60
   width: 60px
   margin: 0 auto
+.imgw-128
+  width: 128px
+  margin: 0 auto
 .imgw-100
   width: 100px
+  margin: 0 auto
+.imgw-125
+  width: 125px
   margin: 0 auto
 .imgw-190
   width: 190px
   margin: 0 auto
+.imgw-245
+  width: 245px
+  margin: 0 auto
+.imgwh
+  width: auto
+  height: auto
+  max-height: 190px
+  max-width: 152px
+  margin: auto
 
 .titulo-con-imagen
   display: flex
@@ -213,6 +234,12 @@ figcaption, table caption
     .crd_hover_txt--body
       p
         font-size: 0.85em
+
+.custom-hover-card
+  .crd_hover_txt--body
+    transform: translateY(calc( 100% - 3.5rem ))
+    p
+      font-size: 0.85em
 
 .tabs-a__tab
   background-color: $color-primario
