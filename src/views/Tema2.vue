@@ -32,8 +32,19 @@
         img.titulo-con-imagen__imagen(src="@/assets/curso/common/title-icon.png")
         h3.titulo-con-imagen__texto Registros de datos biológicos
 
-    p El registro de datos biológicos es el proceso mediante el cual se recopila, documenta y organiza la información científica relacionada con las características de los especímenes que forman parte de una colección biológica. Su finalidad es mantener datos precisos y verificables que permitan reconocer los ejemplares, facilitar su estudio y conservar la información necesaria para futuras investigaciones. 
-    p.mb-5 Estos registros deben elaborarse siguiendo criterios institucionales y procedimientos estandarizados, con el propósito de garantizar la calidad, integridad y trazabilidad de la información. Cada dato debe registrarse de manera clara, utilizando criterios técnicos que faciliten su interpretación y permitan relacionarlo con el ejemplar correspondiente. 
+    .row.justify-content-center.align-items-center.mb-4.mb-lg-5
+      .col-sm-6.col-lg-3
+        figure
+          img.mb-4.mb-lg-0(src="@/assets/curso/tema2/25.png", alt="" data-aos="zoom-in-down")
+      .col-lg-9
+        p El registro de datos biológicos es el proceso mediante el cual se recopila, documenta y organiza la información científica relacionada con las características de los especímenes que forman parte de una colección biológica. Su finalidad es mantener datos precisos y verificables que permitan reconocer los ejemplares, facilitar su estudio y conservar la información necesaria para futuras investigaciones. 
+        .bg-grad-sec-cont.p-4.py-3.mb-4.mb-lg-0.rounded-4
+          .row.justify-content-center.align-items-center
+            .col-sm-4.col-lg-2.col-xl-1.d-none.d-lg-block
+              figure
+                img.imgw-60(src='@/assets/curso/tema2/26.png', alt='')
+            .col-lg-10.col-xl-11
+              p.mb-0 Estos registros deben elaborarse siguiendo criterios institucionales y procedimientos estandarizados, con el propósito de garantizar la calidad, integridad y trazabilidad de la información. Cada dato debe registrarse de manera clara, utilizando criterios técnicos que faciliten su interpretación y permitan relacionarlo con el ejemplar correspondiente. 
 
     .row.justify-content-center.z-2.mb-5
       .col-xl-10
