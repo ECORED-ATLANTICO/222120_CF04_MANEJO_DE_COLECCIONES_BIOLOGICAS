@@ -438,25 +438,6 @@
           p.mb-0 Las orientaciones de conservación preventiva del Canadian Conservation Institute y del National Park Service destacan la importancia de reconocer los agentes de deterioro, documentar sus evidencias y mantener programas de inspección y control de plaga.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
 </template>
 
 <script>
