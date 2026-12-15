@@ -168,176 +168,141 @@ export default {
   },
   glosario: [
     {
-      termino: 'Biodiversidad',
+      termino: '<em>Acronym</em> (Acrónimo de Colección)',
       significado:
-        'Variedad de organismos, ecosistemas y relaciones biológicas presentes en un territorio.',
+        'Código alfabético único de identificación institucional (ej., MHN-UIS, CFA) que precede al número de catálogo de un espécimen en publicaciones científicas.',
     },
     {
-      termino: 'Bioseguridad',
+      termino: 'Alizarina',
       significado:
-        'Medidas para prevenir riesgos biológicos durante la manipulación de organismos y muestras.',
+        'Colorante orgánico sintético utilizado en técnicas de transparentado esquelético para teñir selectivamente el tejido óseo calcificado de rojo.',
     },
     {
-      termino: 'Colección biológica',
+      termino: 'Biodeterioro',
       significado:
-        'Conjunto organizado de especímenes conservados con información asociada para fines científicos.',
+        'Alteración, degradación o destrucción irreversible de los materiales de una colección causada por la acción de agentes biológicos como hongos, bacterias e insectos plaga.',
     },
     {
-      termino: 'Conservación',
+      termino: 'Colección de Referencia',
       significado:
-        'Acciones destinadas a mantener la integridad y características de un espécimen.',
+        'Acervo de especímenes debidamente preservados, catalogados y organizados sistemáticamente, que sirve como base para investigaciones científicas y comparaciones taxonómicas.',
     },
     {
-      termino: 'Contaminación cruzada',
+      termino: 'Conservación Preventiva',
       significado:
-        'Transferencia no deseada de material biológico entre muestras, instrumentos u organismos.',
+        'Conjunto de estrategias y controles ambientales indirectos (temperatura, humedad, luz, asepsia) diseñados para mitigar riesgos y prevenir el deterioro de los acervos antes de que ocurra el daño.',
     },
     {
-      termino: 'Coordenadas geográficas',
+      termino: 'Cuarentena',
       significado:
-        'Valores que permiten determinar la ubicación de un punto sobre la superficie terrestre.',
+        'Procedimiento de aislamiento profiláctico y tratamiento térmico por congelación al que se somete todo material biológico antes de su ingreso a los depósitos para prevenir plagas.',
     },
     {
-      termino: 'Espécimen biológico',
+      termino: 'Curaduría Científica',
       significado:
-        'Organismo silvestre vivo o muerto, o cualquiera de sus productos, partes o derivados.',
+        'Gestión especializada que abarca el cuidado físico, mantenimiento, ordenamiento taxonómico y administración de los datos asociados a los especímenes de una colección.',
     },
     {
-      termino: 'Esfuerzo de muestreo',
+      termino: '<em>Darwin Core</em>',
       significado:
-        'Cantidad de trabajo aplicada para obtener información mediante un muestreo biológico.',
+        'Estándar internacional de informática biológica que define un conjunto de términos y atributos normalizados para facilitar el intercambio de datos sobre biodiversidad.',
+    },
+    {
+      termino: 'Derméstidos',
+      significado:
+        'Coleópteros de la familia Dermestidae (ej., <em>Dermestes maculatus</em>) cuyas larvas necrofágas se utilizan para la limpieza ósea o constituyen plagas destructivas en pieles secas.',
+    },
+    {
+      termino: 'Espécimen Tipo',
+      significado:
+        'Ejemplar de referencia física sobre el cual se fundamenta la descripción científica original y el nombre de un nuevo taxón.',
+    },
+    {
+      termino: 'Etanol',
+      significado:
+        'Alcohol etílico reactivo utilizado comúnmente en concentraciones del 70% al 80% como medio de conservación química a largo plazo para colecciones húmedas.',
+    },
+    {
+      termino: 'Fijación Celular',
+      significado:
+        'Proceso químico reactivo que detiene la autolisis de los tejidos y preserva la estructura celular mediante el uso de reactivos como el formol tamponado.',
+    },
+    {
+      termino: 'Formaldehído (Formol)',
+      significado:
+        'Gas soluble en agua (utilizado en solución acuosa al 10%) empleado como fijador celular principal, de manejo restringido por su toxicidad y carcinogenicidad (Barreiro Rodríguez et al., 1994, p. 44).',
     },
     {
       termino: 'Georreferenciación',
       significado:
-        'Asignación de una ubicación espacial mediante coordenadas geográficas.',
+        'Asignación de coordenadas geográficas numéricas derivadas a partir de descripciones textuales de localidades de colecta mediante herramientas de SIG.',
     },
     {
-      termino: 'Hábitat',
+      termino: 'Holotipo',
       significado:
-        'Lugar y condiciones ambientales donde vive y se desarrolla un organismo.',
+        'Espécimen único designado formalmente por el autor de una especie como el patrón tipo definitorio del taxón.',
     },
     {
-      termino: 'Información asociada',
+      termino: 'Maceración',
       significado:
-        'Datos relacionados con la identificación, ubicación y características del espécimen recolectado.',
+        'Proceso de ablandamiento y digestión orgánica del tejido muscular adherido a los huesos mediante la acción de cultivos bacterianos o químicos (Barreiro Rodríguez et al., 1994, p. 43; Fundación de Historia Natural Félix de Azara, 2013, p. 4).',
     },
     {
-      termino: 'Inspección',
+      termino: 'Paratipo',
       significado:
-        'Revisión sistemática de equipos, muestras, sitios o procedimientos según criterios establecidos.',
+        'Cada uno de los especímenes adicionales de la serie tipo catalogados en la descripción original de una especie, excluyendo el holotipo.',
     },
     {
-      termino: 'Muestra biológica',
+      termino: 'Taxidermia',
       significado:
-        'Material obtenido de un organismo o ambiente para estudio, análisis o conservación.',
+        'Arte y técnica curatorial de disecar, curar y montar pieles de animales sobre estructuras artísticas que reproducen su anatomía viva.',
     },
     {
-      termino: 'Muestreo biológico',
+      termino: 'Termohigrómetro',
       significado:
-        'Proceso planificado para obtener información representativa de organismos o muestras.',
+        'Instrumento de medición utilizado para registrar de forma continua las variaciones de temperatura y humedad relativa en un depósito.',
     },
     {
-      termino: 'Muestreo invasivo',
+      termino: 'Trazabilidad de Datos',
       significado:
-        'Procedimiento que requiere manipulación directa del organismo para obtener una muestra.',
-    },
-    {
-      termino: 'Muestreo no invasivo',
-      significado:
-        'Obtención de material biológico sin manipular directamente al organismo.',
-    },
-    {
-      termino: 'Permiso de recolección',
-      significado:
-        'Autorización requerida para determinadas actividades de recolección de especímenes silvestres.',
-    },
-    {
-      termino: 'Preservación',
-      significado:
-        'Aplicación de procedimientos para evitar o retardar el deterioro de una muestra.',
-    },
-    {
-      termino: 'Preservante',
-      significado:
-        'Sustancia utilizada para conservar determinadas características de una muestra biológica.',
-    },
-    {
-      termino: 'Representatividad',
-      significado:
-        'Correspondencia entre la muestra obtenida y las características del universo estudiado.',
-    },
-    {
-      termino: 'SIG',
-      significado:
-        'Sistema para gestionar, analizar y representar información relacionada con ubicaciones geográficas.',
-    },
-    {
-      termino: 'SST',
-      significado:
-        'Conjunto de acciones destinadas a prevenir riesgos derivados de las actividades laborales.',
-    },
-    {
-      termino: 'Técnica de recolección',
-      significado:
-        'Método utilizado para obtener organismos o muestras según el objetivo del proyecto.',
+        'Capacidad de rastrear el historial, ubicación, intervenciones físicas y citaciones de un espécimen desde su colecta en campo hasta su publicación digital.',
     },
   ],
   referencias: [
     {
       referencia:
-        'Autoridad Nacional de Licencias Ambientales. (s. f.). Requisitos del trámite: Permiso de estudio para la recolección de especímenes de especies silvestres de la diversidad biológica con fines de elaboración de estudios ambientales.',
-      link: 'https://centromonitoreo.anla.gov.co/tramites-y-servicios/permisos-tramites-ambientales/pe-reef-estudios-ambientales/requisitos-del-tramite-pe-reea',
+        'Arbeláez-Cortés, E., Criales-Hernández, M. I., Ramírez, M. P., Serrano, V. H., Miranda, D. R., Fuentes Lorenzo, J. L., Marchant, S. A., & Castaño, A. F. (2019). Protocolo de manejo de las colecciones biológicas de la Universidad Industrial de Santander (versión 4.0). Escuela de Biología, Facultad de Ciencias, Universidad Industrial de Santander.',
+      link: 'https://bio.uis.edu.co/eisi/images/ArchivosEditor/20200217154231-20200211152521-protocolo_de_colecciones_uis_v40-1.pdf',
     },
     {
       referencia:
-        'Carreño, M. F., Castaño Rivera, A., Castiblanco, H. D., Lozano Flórez, J., Tobón, J. C., Cifuentes Acevedo, S., Gómez Rangel, S. Y., & Reyes-Amaya, N. (2026). Manual para la toma de muestras biológicas en mamíferos silvestres con fines de investigación y vigilancia de patógenos virales por laboratorio. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt & Instituto Nacional de Salud.',
+        'Bandala López, A. Y. (2022). Procedimientos para el manejo, preservación y computarización de ejemplares mamíferos para las colecciones científicas [Tesis de Licenciatura, Universidad Autónoma Metropolitana Unidad Xochimilco].',
+      link: 'https://repositorio.xoc.uam.mx/jspui/bitstream/123456789/26479/1/250095.pdf',
+    },
+    {
+      referencia:
+        'Barreiro Rodríguez, J., González Fernández, J. E., & Rey Fraile, I. (1994). Las colecciones de vertebrados: Uso y gestión. En B. Sanchíz (Ed.), Manual de catalogación y gestión de las colecciones científicas de Historia Natural (pp. 21-80). Museo Nacional de Ciencias Naturales, CSIC.',
       link: '',
     },
     {
       referencia:
-        'Gonzalez, M. A., & Arenas-Castro, H. (Eds.). (2017). Recolección de tejidos biológicos para análisis genéticos. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.',
-      link: '',
+        'Chapman, A. D., & Wieczorek, J. R. (2020). Guía de buenas prácticas de georreferenciación. Secretariado de GBIF.',
+      link: 'https://docs.gbif.org/georeferencing-best-practices/1.0/es/guia-de-buenas-practicas-de-georreferenciacion.es.pdf',
     },
     {
       referencia:
-        'Ministerio de Ambiente y Desarrollo Sostenible. (2013). Decreto 1376 de 2013, por el cual se reglamenta el permiso de recolección de especímenes de especies silvestres de la diversidad biológica con fines de investigación científica no comercial.',
-      link: '',
+        'Consejo Internacional de Museos. (s. f.). Normas y directrices.',
+      link: 'https://icom.museum/wp-content/uploads/2022/03/Accessioning-Guidelines_ES.pdf',
     },
     {
       referencia:
-        'Ministerio de Ambiente y Desarrollo Sostenible. (2024, 6 de febrero). Resolución 0126 de 2024. Por la cual se establece el listado oficial de las especies silvestres amenazadas de la diversidad biológica colombiana continental y marino-costera.',
-      link: 'https://www.minambiente.gov.co/wp-content/uploads/2024/02/Resolucion-0126-de-2024.pdf',
+        'Fundación de Historia Natural Félix de Azara. (2013). Reglamento para el manejo de las colecciones científicas. Universidad Maimónides.',
+      link: 'https://www.fundacionazara.org.ar/img/colecciones/reglamento-de-colecciones-cientificas.pdf',
     },
     {
       referencia:
-        'Muñoz García, C. I., Rendón Franco, E., López Díaz, O., Ruiz Romero, R. A., Aréchiga Ceballos, N., Villanueva García, C., Rodas-Martínez, A. Z., Valle Lira, C., Trillanes, C., & Arellano Aguilar, O. (2017). Colecta y conservación de muestras de fauna silvestre en condiciones de campo. Universidad Autónoma Metropolitana, Unidad Xochimilco.',
-      link: '',
-    },
-    {
-      referencia:
-        'Policía Nacional de Colombia. (2021). Toma de muestras biológicas de especies silvestres con fines de identificación (2DC-GU-0053). Policía Nacional de Colombia.',
-      link: '',
-    },
-    {
-      referencia:
-        'Presidencia de la República de Colombia. (2013, 27 de diciembre). Decreto 3016 de 2013. Por el cual se reglamenta el permiso de estudio para la recolección de especímenes de especies silvestres de la diversidad biológica con fines de elaboración de estudios ambientales.',
-      link: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=59154',
-    },
-    {
-      referencia:
-        'Sistema de Información sobre Biodiversidad de Colombia. (s. f.). Estándar <em>Darwin Core</em>.',
-      link: 'https://biodiversidad.co/elementos-darwin-core',
-    },
-    {
-      referencia:
-        'Soto-Calderón, I. D., Salazar-Meneses, M. F., Maldonado, A. M., Mendoza, A. P., Del Valle-Useche, C. M., & Ussa-Pérez, D. A. (Eds.). (2023). Guía para la colecta de muestras biológicas de especies silvestres para análisis genéticos (versión 1.0). Universidad de Antioquia.',
-      link: 'https://www.entropika.org/_files/ugd/beb95d_82c3f05cb21a465b8e0f5e7656b4a04d.pdf',
-    },
-    {
-      referencia:
-        'Villarreal, H., Álvarez, M., Córdoba-Córdoba, S., Escobar, F., Fagua, G., Gast, F., Mendoza-Cifuentes, H., Ospina, M., & Umaña, A. M. (2004). Manual de métodos para el desarrollo de inventarios de biodiversidad. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.',
-      link: 'https://www.zin.ru/animalia/coleoptera/pdf/villareal_et_al_2004.pdf',
+        'Secretariado de GBIF & Asociación Internacional para la Evaluación de Impactos. (2020). Buenas prácticas para la publicación de datos sobre biodiversidad procedentes de evaluaciones de impacto ambiental.',
+      link: 'https://docs.gbif.org/eia-best-practices/1.0/es/buenas-practicas-para-la-publicacion-de-datos-sobre-biodiversidad-procedentes-de-evaluaciones-de-impacto-ambiental.es.pdf',
     },
   ],
   creditos: [
@@ -386,7 +351,7 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Nombre responsable',
+          nombre: 'Fabio Fonseca Arguelles',
           cargo: 'Desarrollador <i>full stack</i>',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
