@@ -97,7 +97,7 @@ export default {
           mensaje_correcto:
             'La respuesta es correcta. El aprendiz identifica que las etiquetas internas requieren materiales y tintas compatibles con el medio de conservación para mantener legible la información.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo',
+            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 3,
@@ -525,7 +525,7 @@ export default {
           mensaje_correcto:
             'La respuesta es correcta. El aprendiz distingue las alteraciones físicas como cambios en la estructura, forma, dimensiones o integridad del espécimen.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo',
+            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 15,
@@ -702,7 +702,7 @@ export default {
           mensaje_correcto:
             'La respuesta es correcta. El aprendiz reconoce que la evaluación compara las condiciones antes y después de la intervención y verifica el control del riesgo y la ausencia de nuevas alteraciones.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo',
+            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 20,
@@ -739,7 +739,7 @@ export default {
           mensaje_correcto:
             'La respuesta es correcta. El aprendiz reconoce que la evaluación compara las condiciones antes y después de la intervención y verifica el control del riesgo y la ausencia de nuevas alteraciones.',
           mensaje_incorrecto:
-            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo',
+            'Respuesta incorrecta, revise nuevamente el contenido del componente formativo.',
         },
       ],
       mensaje_final_aprobado:

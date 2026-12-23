@@ -15,7 +15,7 @@
     
     separador
     #t_3_1.titulo-segundo.color-acento-contenido(data-aos="flip-up")
-      h2 3.1 Condiciones de almacenamiento 
+      h2 3.1 Variables ambientales, instrumentos y técnicas de medición
     
     .bloque-texto-g.color-terciario.p-3.p-sm-4.p-md-5.mb-5
       .bloque-texto-g__img(
@@ -119,56 +119,56 @@
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Termómetro")
             .row.justify-content-center.align-items-center
               .col-lg-7
-                p.mb-0 Mide la temperatura del ambiente. Permite controlar las condiciones térmicasen salas y gabinetes de conservación.
+                p.mb-0 Mide la temperatura del ambiente. Permite controlar las condiciones térmicas en salas y gabinetes de conservación.
               .col-lg-4
                 figure
                   img.imgwh(src='@/assets/curso/tema3/12.png', alt='')
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Higrómetro")
             .row.justify-content-center.align-items-center
               .col-lg-7
-                p.mb-0 Mide la humedad relativadel aire.Ayuda a detectarcondiciones que favorecenhongos, desecación odeformaciones.
+                p.mb-0 Mide la humedad relativa del aire. Ayuda a detectar condiciones que favorezcan hongos, desecación o deformaciones.
               .col-lg-4
                 figure
                   img.imgwh(src='@/assets/curso/tema3/13.png', alt='')
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Termohigrómetro")
             .row.justify-content-center.align-items-center
               .col-lg-7
-                p.mb-0 Registra temperatura yhumedad relativaen un mismo equipo.Facilita inspeccionesperiódicas.
+                p.mb-0 Registra temperatura y humedad relativa en un mismo equipo. Facilita inspecciones periódicas.
               .col-lg-4
                 figure
                   img.imgwh(src='@/assets/curso/tema3/14.png', alt='')
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Registrador de datos")
             .row.justify-content-center.align-items-center
               .col-lg-7
-                p.mb-0 Almacena medicionesautomáticas a intervalosprogramados.Permite analizarfluctuaciones y tendencias.
+                p.mb-0 Almacena mediciones automáticas a intervalos programados. Permite analizar fluctuaciones y tendencias.
               .col-lg-4
                 figure
                   img.imgwh(src='@/assets/curso/tema3/15.png', alt='')
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Luxómetro")
             .row.justify-content-center.align-items-center
               .col-lg-7
-                p.mb-0 Mide la intensidad de la luz.Se utiliza para evaluarla iluminación sobrelos especímenes.
+                p.mb-0 Mide la intensidad de la luz. Se utiliza para evaluar la iluminación sobre los especímenes.
               .col-lg-4
                 figure
                   img.imgwh(src='@/assets/curso/tema3/16.png', alt='')
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Medidor UV")
             .row.justify-content-center.align-items-center
               .col-lg-7
-                p.mb-0 Mide la radiaciónultravioleta.Ayuda a controlar fuentesde luz dañinas paramateriales sensibles.
+                p.mb-0 Mide la radiación ultravioleta. Ayuda a controlar fuentes de luz dañinas para materiales sensibles.
               .col-lg-4
                 figure
                   img.imgwh(src='@/assets/curso/tema3/17.png', alt='')
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Medidor de calidad del aire")
             .row.justify-content-center.align-items-center
               .col-lg-7
-                p.mb-0 Evalúa partículas ocontaminantesen el ambiente.Contribuye al seguimientodel entorno.
+                p.mb-0 Evalúa partículas o contaminantes en el ambiente. Contribuye al seguimiento del entorno.
               .col-lg-4
                 figure
                   img.imgwh(src='@/assets/curso/tema3/18.png', alt='')
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Anemómetro")
             .row.justify-content-center.align-items-center
               .col-lg-7
-                p.mb-0 Mide la velocidad del aire.Permite evaluar lacirculación dentro delas instalaciones.
+                p.mb-0 Mide la velocidad del aire. Permite evaluar la circulación dentro de las instalaciones.
               .col-lg-4
                 figure
                   img.imgwh(src='@/assets/curso/tema3/19.png', alt='')
@@ -214,9 +214,9 @@
           img(data-aos="fade-down-right", src="@/assets/curso/tema3/24.png", alt="")
     
     .row.justify-content-center.align-items-center.z-2.mb-5
-      .col-lg-10
+      .col-lg-9
         .titulo-sexto.color-acento-contenido.mb-4
-          h5 Figura 2.
+          h5 Figura 3.
           span Técnicas de medición
         img.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema3/25-mob.svg", alt="La figura presenta un esquema circular que organiza, de manera secuencial, varias acciones de revisión aplicadas al material biológico conservado. En el centro se destaca el proceso general y, alrededor, se distribuyen etapas conectadas con flechas, acompañadas de íconos y ejemplos visuales.")
         img.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema3/25.svg", alt="La figura presenta un esquema circular que organiza, de manera secuencial, varias acciones de revisión aplicadas al material biológico conservado. En el centro se destaca el proceso general y, alrededor, se distribuyen etapas conectadas con flechas, acompañadas de íconos y ejemplos visuales.")
@@ -263,7 +263,7 @@
 
     separador
     #t_3_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
-      h2 3.3 Prácticas de conservación y almacenamiento de especímenes biológicos
+      h2 3.3 Identificación y registro de alteraciones físicas, químicas y biológicas
 
     img(data-aos="fade-up", src="@/assets/curso/tema3/27.png", alt="")
     .row.justify-content-center.z-2
@@ -288,6 +288,11 @@
     p Las alteraciones físicas son modificaciones en la estructura, forma, dimensiones o integridad de los especímenes, generalmente asociadas con fuerzas mecánicas, manipulación, transporte, condiciones de almacenamiento inadecuadas o cambios ambientales. 
 
     p.mb-5 Pueden afectar ejemplares conservados en seco o en líquidos y comprometer su utilidad para determinadas investigaciones. 
+
+    .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
+      .titulo-con-imagen__fondo
+        img.titulo-con-imagen__imagen(src="@/assets/curso/common/title-icon.png")
+        h3.titulo-con-imagen__texto Principales alteraciones físicas
 
     .row.justify-content-center.mb-5
       .col-xl-4.col-lg-6.col-md-9.col-11.mb-4

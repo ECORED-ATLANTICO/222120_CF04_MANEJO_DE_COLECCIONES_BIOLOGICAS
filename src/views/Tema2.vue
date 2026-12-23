@@ -70,13 +70,6 @@
                   img(src='@/assets/curso/tema2/3.png', alt='')
               .col-lg-5
                 p.mb-0 Registrar el sexo biológico del organismo cuando pueda determinarse mediante características observables o procedimientos técnicos apropiados. Este dato es relevante para estudiar diferencias morfológicas, aspectos reproductivos y variaciones entre individuos de una misma especie. Cuando no pueda establecerse, debe indicarse como no determinado. 
-          .tarjeta.bg-primario-p10.p-4.py-5(titulo="Identificación taxonómica")
-            .row.justify-content-center.align-items-center
-              .col-lg-7
-                figure
-                  img(src='@/assets/curso/tema2/3.png', alt='')
-              .col-lg-5
-                p.mb-0 Registrar el nombre científico del organismo y su ubicación dentro de la clasificación biológica, considerando categorías como reino, filo, clase, orden, familia, género y especie. La identificación debe sustentarse en características verificables y fuentes científicas, indicando el nivel taxonómico alcanzado cuando no sea posible determinar la especie.
           .tarjeta.bg-primario-p10.p-4.py-5(titulo="Estado de desarrollo")
             .row.justify-content-center.align-items-center
               .col-lg-7
@@ -123,7 +116,7 @@
           p.mb-0 La información de colecta son datos que documentan las circunstancias en las que un espécimen biológico fue recolectado en su entorno natural o en otro lugar de procedencia. Estos registros permiten establecer su origen geográfico, temporal y ambiental, así como identificar a las personas responsables de la actividad. 
       
     p Su importancia radica en que proporcionan el contexto necesario para interpretar científicamente los ejemplares, estudiar su distribución, relacionarlos con las características del hábitat y garantizar la trazabilidad desde el lugar de recolección hasta su incorporación a una colección biológica.  
-    p.mb-5 Un registro adecuado facilita la interpretación científica de las muestras, fortalece su trazabilidad y contribuye a mantener su valor para futuras investigaciones. A continuación, se presentan los principales datos que deben considerarse durante este proceso 
+    p.mb-5 Un registro adecuado facilita la interpretación científica de las muestras, fortalece su trazabilidad y contribuye a mantener su valor para futuras investigaciones. A continuación, se presentan los principales datos que deben considerarse durante este proceso.
 
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5.z-2
       .col-lg-9
@@ -182,7 +175,7 @@
     
     .titulo-sexto.color-acento-contenido.mb-4
       h5 Tabla 1.
-      span Tipos de documentación audio visual
+      span Tipos de documentación audiovisual
     .tabla-a.color-acento-botones.tabla-a--text-left.mb-5
       table
         thead
@@ -238,7 +231,7 @@
 
     p Los formatos son instrumentos físicos o digitales que permiten recopilar y organizar los datos de los especímenes siguiendo una estructura previamente establecida. Su utilización facilita el diligenciamiento uniforme de la información y permite verificar que los campos requeridos se encuentren completos. 
 
-    p.mb-5 En las colecciones biológicas pueden emplearse diferentes formatos según la actividad realizada 
+    p.mb-5 En las colecciones biológicas pueden emplearse diferentes formatos según la actividad realizada.
 
     .titulo-sexto.color-acento-contenido.mb-4
       h5 Tabla 2.
@@ -306,7 +299,7 @@
             td(colspan="3") Son aplicaciones diseñadas para gestionar la información de ejemplares científicos, incluyendo catalogación, registros taxonómicos, documentación asociada, consultas y seguimiento. 
           tr(style="background-color: #FFFFFF")
             td #[strong Plataformas de publicación de biodiversidad]
-            td(colspan="3") Facilitan la divulgación e intercambio de datos estandarizados entre instituciones científicas. En Colombia se destaca el SiB Colombia, que permite publicar conjuntos de datos sobre biodiversidad 
+            td(colspan="3") Facilitan la divulgación e intercambio de datos estandarizados entre instituciones científicas. En Colombia se destaca el SiB Colombia, que permite publicar conjuntos de datos sobre biodiversidad.
           
     .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
       .titulo-con-imagen__fondo
@@ -326,7 +319,7 @@
 
     .titulo-sexto.color-acento-contenido.mb-4
       h5 Tabla 4.
-      span Estándares utilizados en la gestión de datos sobre biodiversidad.
+      span Estándares utilizados en la gestión de datos sobre biodiversidad
     .tabla-a.color-acento-botones.tabla-a--text-left.mb-5
       table
         thead
@@ -335,19 +328,19 @@
             th(colspan="3") Descripción y aplicación 
         tbody
           tr(style="background-color: #FFFFFF")
-            td #[strong #[em Darwin Core (DwC)]]
+            td Darwin Core (DwC)
             td(colspan="3") Estándar internacional que establece términos comunes para describir registros de biodiversidad, incluyendo organismos, identificación taxonómica, eventos de colecta y ubicación geográfica. Facilita el intercambio de datos entre colecciones y plataformas científicas. 
           tr(style="background-color: #FFFFFF")
-            td #[strong #[em Ecological Metadata Language (EML)]]
+            td Ecological Metadata Language (EML)
             td(colspan="3") Estándar utilizado para documentar los metadatos de conjuntos de información científica. Permite describir su origen, responsables, metodología, cobertura y condiciones de utilización. 
           tr(style="background-color: #FFFFFF")
-            td #[strong #[em Plinian Core]]
+            td Plinian Core
             td(colspan="3") Estándar orientado a organizar y compartir información descriptiva sobre especies, incluyendo características biológicas, distribución y otros aspectos relevantes para su conocimiento. 
     
     .row.justify-content-center
       .col-lg-10
         .cajon.color-acento-contenido.p-4
-          p.mb-0 El Sistema de Información sobre Biodiversidad de Colombia (SiB Colombia) promueve estos tres estándares para estructurar, documentar e intercambiar información científica 
+          p.mb-0 El Sistema de Información sobre Biodiversidad de Colombia (SiB Colombia) promueve estos tres estándares para estructurar, documentar e intercambiar información científica.
 
     separador
     #t_2_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -515,9 +508,9 @@
           .row.align-items-center.justify-content-center
             .col-sm-8.col-lg-8.p-4
               h5 ¿Sabías qué?
-              p A continuación, se invita a ir al siguiente pódcast: 
+              p A continuación, se invita a consultar el pódcast: 
               TarjetaAudio.mb-3(
-                texto="Misión Médica: cuidar la vida también exige protección"
+                texto="Sintonía contable: el lenguaje de los negocios"
                 tiempo
                 :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = true")

@@ -192,32 +192,32 @@
             .row-table__img
               figure
                 img(src="@/assets/curso/tema4/14.svg", alt="")
-            p.mb-0 Examinar el espécimen: Observar detalladamente sus características físicas, morfológicas y biológicas para identificar los rasgos que permitan su clasificación. 
+            p.mb-0 #[strong Examinar el espécimen:] Observar detalladamente sus características físicas, morfológicas y biológicas para identificar los rasgos que permitan su clasificación. 
           .row-table__line.bg-secundario-s5
             .row-table__img
               figure
                 img(src="@/assets/curso/tema4/15.svg", alt="")
-            p.mb-0 Comparar características: Contrastar los rasgos observados con claves taxonómicas, guías de identificación, literatura especializada o ejemplares de referencia. 
+            p.mb-0 #[strong Comparar características:] Contrastar los rasgos observados con claves taxonómicas, guías de identificación, literatura especializada o ejemplares de referencia. 
           .row-table__line.bg-secundario-s10
             .row-table__img
               figure
                 img(src="@/assets/curso/tema4/16.svg", alt="")
-            p.mb-0 Determinar el grupo taxonómico: Establecer su clasificación dentro de las categorías correspondientes, como reino, filo, clase, orden, familia, género y especie, según el nivel de identificación alcanzado. 
+            p.mb-0 #[strong Determinar el grupo taxonómico:] Establecer su clasificación dentro de las categorías correspondientes, como reino, filo, clase, orden, familia, género y especie, según el nivel de identificación alcanzado. 
           .row-table__line.bg-secundario-s5
             .row-table__img
               figure
                 img(src="@/assets/curso/tema4/17.svg", alt="")
-            p.mb-0 Verificar la denominación científica: Consultar bases de datos y fuentes científicas confiables para confirmar el nombre científico, su validez y posibles actualizaciones taxonómicas. 
+            p.mb-0 #[strong Verificar la denominación científica:] Consultar bases de datos y fuentes científicas confiables para confirmar el nombre científico, su validez y posibles actualizaciones taxonómicas. 
           .row-table__line.bg-secundario-s10
             .row-table__img
               figure
                 img(src="@/assets/curso/tema4/18.svg", alt="")
-            p.mb-0 Registrar la identificación: Documentar los resultados, incluyendo el nombre común (si aplica), nombre científico, clasificación taxonómica, fuente consultada y datos del responsable de la identificación. 
+            p.mb-0 #[strong Registrar la identificación:] Documentar los resultados, incluyendo el nombre común (si aplica), nombre científico, clasificación taxonómica, fuente consultada y datos del responsable de la identificación. 
           .row-table__line.bg-secundario-s5
             .row-table__img
               figure
                 img(src="@/assets/curso/tema4/19.svg", alt="")
-            p.mb-0 Actualizar la información: Revisar periódicamente la identificación y actualizar los registros cuando existan nuevas evidencias científicas, cambios en la clasificación o correcciones en la denominación. 
+            p.mb-0 #[strong Actualizar la información:] Revisar periódicamente la identificación y actualizar los registros cuando existan nuevas evidencias científicas, cambios en la clasificación o correcciones en la denominación. 
       .col-lg-3.d-none.d-lg-block
         figure
           img(data-aos="fade-down-right", src="@/assets/curso/tema1/18.png", alt="")
@@ -239,32 +239,32 @@
         .row.justify-content-center.mb-3
           .col-6
             img.imgw-100(src='@/assets/curso/tema1/20.png' alt='')
-        p.mb-0.text-center #[strong Consultar el sistema de codificación institucional]: Revisar los lineamientos y criterios establecidos por la institución para la asignación de códigos. 
+        p.mb-0.text-center #[strong Consultar el sistema de codificación institucional]: revisar los lineamientos y criterios establecidos por la institución para la asignación de códigos. 
       .tarjeta.bg-primario-p5.p-4.pt-5.bg-sistema-h
         .row.justify-content-center.mb-3
           .col-6
             img.imgw-100(src='@/assets/curso/tema1/21.png' alt='')
-        p.mb-0.text-center #[strong Verificar identificadores existentes]: Comprobar si el espécimen ya cuenta con un código asignado, evitando duplicidades o registros inconsistentes. 
+        p.mb-0.text-center #[strong Verificar identificadores existentes]: comprobar si el espécimen ya cuenta con un código asignado, evitando duplicidades o registros inconsistentes. 
       .tarjeta.bg-primario-p5.p-4.pt-5.bg-sistema-h
         .row.justify-content-center.mb-3
           .col-6
             img.imgw-100(src='@/assets/curso/tema1/22.png' alt='')
-        p.mb-0.text-center #[strong Asignar un código único]: Generar un identificador conforme a la estructura de codificación institucional, garantizando que sea exclusivo para cada espécimen. 
+        p.mb-0.text-center #[strong Asignar un código único]: generar un identificador conforme a la estructura de codificación institucional, garantizando que sea exclusivo para cada espécimen. 
       .tarjeta.bg-primario-p5.p-4.pt-5.bg-sistema-h
         .row.justify-content-center.mb-3
           .col-6
             img.imgw-100(src='@/assets/curso/tema1/23.png' alt='')
-        p.mb-0.text-center #[strong Incorporar el código en la etiqueta]: Registrar el identificador en la etiqueta correspondiente, procurando que sea legible, permanente y esté correctamente asociado al espécimen. 
+        p.mb-0.text-center #[strong Incorporar el código en la etiqueta]: registrar el identificador en la etiqueta correspondiente, procurando que sea legible, permanente y esté correctamente asociado al espécimen. 
       .tarjeta.bg-primario-p5.p-4.pt-5.bg-sistema-h
         .row.justify-content-center.mb-3
           .col-6
             img.imgw-100(src='@/assets/curso/tema1/24.png' alt='')
-        p.mb-0.text-center #[strong Relacionar los registros]: Vincular el código con la documentación física, el inventario institucional y la base de datos digital para facilitar su seguimiento y consulta. 
+        p.mb-0.text-center #[strong Relacionar los registros]: vincular el código con la documentación física, el inventario institucional y la base de datos digital para facilitar su seguimiento y consulta. 
       .tarjeta.bg-primario-p5.p-4.pt-5.bg-sistema-h
         .row.justify-content-center.mb-3
           .col-6
             img.imgw-100(src='@/assets/curso/tema1/25.png' alt='')
-        p.mb-0.text-center #[strong Verificar la correspondencia de la información]: Comprobar que el código coincida en la etiqueta, el inventario y los registros digitales, corrigiendo cualquier inconsistencia detectada. 
+        p.mb-0.text-center #[strong Verificar la correspondencia de la información]: comprobar que el código coincida en la etiqueta, el inventario y los registros digitales, corrigiendo cualquier inconsistencia detectada. 
 
     .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
       .titulo-con-imagen__fondo
@@ -276,7 +276,7 @@
         figure
           img.mb-4.mb-lg-0(src="@/assets/curso/tema1/26.png", alt="" data-aos="zoom-in-down")
       .col-lg-11
-        p.mb-0 La catalogación permite incorporar formalmente los ejemplares al sistema documental de una colección mediante el registro organizado de sus características e información asociada. Este procedimiento facilita las consultas, los inventarios, el seguimiento y la utilización científica del material. La incorporación de ejemplares al catálogo institucional exige verificar y organizar la información científica y administrativa asociada. A continuación se muestran las actividades que deben desarrollarse para mantener registros completos, actualizados y confiables, facilitando la consulta y el seguimiento de los especímenes.
+        p.mb-0 La catalogación permite incorporar formalmente los ejemplares al sistema documental de una colección mediante el registro organizado de sus características e información asociada. Este procedimiento facilita las consultas, los inventarios, el seguimiento y la utilización científica del material. La incorporación de ejemplares al catálogo institucional exige verificar y organizar la información científica y administrativa asociada. A continuación se presentan las actividades que deben desarrollarse para mantener registros completos, actualizados y confiables, facilitando la consulta y el seguimiento de los especímenes.
 
     .row.justify-content-center.align-items-center
       .col-sm-6.col-lg-3

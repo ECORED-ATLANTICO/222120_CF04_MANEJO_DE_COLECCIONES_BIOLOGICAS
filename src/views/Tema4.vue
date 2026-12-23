@@ -173,7 +173,7 @@
             .row-table__img
               figure
                 img(src="@/assets/curso/tema4/16.svg", alt="")
-            h5.mb-1 Determinar la necesidad de intervenció
+            h5.mb-1 Determinar la necesidad de intervención
             p.mb-0 Definir si se debe actuar sobre el ejemplar, el entorno o mantener seguimiento.
           .row-table__line.bg-secundario-s5
             .row-table__img
@@ -277,7 +277,7 @@
             img(src='@/assets/curso/tema4/12.png', alt='')
         .col-lg
           .p-4
-            p.mb-0(data-aos="fade-up") El registro de novedades corresponde a la documentación organizada de los acontecimientos, hallazgos y cambios identificados durante las actividades de monitoreo, inspección, intervención y seguimiento de una colección biológica. Su finalidad es conservar información verificable sobre las situaciones que afectan a los especímenes, facilitar la comunicación entre los responsables y mantener un historial que permita consultar los antecedentes de cada ejemplar o unidad de almacenamiento. Las novedades pueden relacionarse con cambios en el estado del material, variaciones ambientales, resultados de intervenciones, fallas en equipos o modificaciones de las condiciones de almacenamiento. A continuación, se muestra un ejemplo de cómo debe ser el formato.
+            p.mb-0(data-aos="fade-up") El registro de novedades corresponde a la documentación organizada de los acontecimientos, hallazgos y cambios identificados durante las actividades de monitoreo, inspección, intervención y seguimiento de una colección biológica. Su finalidad es conservar información verificable sobre las situaciones que afectan a los especímenes, facilitar la comunicación entre los responsables y mantener un historial que permita consultar los antecedentes de cada ejemplar o unidad de almacenamiento. Las novedades pueden relacionarse con cambios en el estado del material, variaciones ambientales, resultados de intervenciones, fallas en equipos o modificaciones de las condiciones de almacenamiento. A continuación, se presenta un ejemplo de cómo debe ser el formato.
 
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-10
@@ -297,7 +297,7 @@
 
     .titulo-sexto.color-acento-contenido.mb-4
       h5 Tabla 10.
-      span Tipos de intervención
+      span Principales aspectos que pueden actualizarse
     .tabla-a.color-acento-botones.tabla-a--text-left.mb-5
       table
         thead
@@ -338,43 +338,15 @@
           .row.align-items-center.justify-content-center
             .col-sm-8.col-lg-8
               h5 ¿Sabías qué?
-              p A continuación, se invita a ir al siguiente pódcast: 
+              p A continuación, se invita a consultar el pódcast: 
               TarjetaAudio.mb-3(
-                texto="Misión Médica: cuidar la vida también exige protección"
+                texto="Sintonía contable: el lenguaje de los negocios"
                 tiempo
                 :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = true")
             .col-8.col-sm-4
               figure
                 img.imgw-190.mb-4.mb-sm-0(src="@/assets/curso/common/mic.png", alt="")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 </template>

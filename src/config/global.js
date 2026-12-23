@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Procedimientos para la trazabilidad y monitoreo en colecciones biológicas',
     Description:
-      'Este componente formativo desarrolla los conocimientos y procedimientos necesarios para gestionar la información asociada a especímenes biológicos, aplicar métodos de preservación preliminar y mantener su integridad durante la recolección, identificación, embalaje y transporte hasta el laboratorio o la colección biológica. Asimismo, aborda la verificación de las condiciones de conservación y la trazabilidad del material recolectado.',
+      'El componente formativo Procedimientos para la trazabilidad y monitoreo en colecciones biológicas fortalece las competencias del aprendiz en identificación, catalogación, gestión de información e inventarios, y trazabilidad de especímenes. Asimismo, aborda el monitoreo ambiental, las inspecciones, el registro de alteraciones y la aplicación de acciones preventivas y correctivas, incluyendo medidas de seguridad, evaluación de resultados y actualización de planes de manejo para contribuir a la conservación del patrimonio biológico.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
   },
@@ -152,7 +152,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/dist.pdf',
+        download: 'downloads/222120_CF04_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
@@ -183,12 +183,12 @@ export default {
         'Alteración, degradación o destrucción irreversible de los materiales de una colección causada por la acción de agentes biológicos como hongos, bacterias e insectos plaga.',
     },
     {
-      termino: 'Colección de Referencia',
+      termino: 'Colección de referencia',
       significado:
         'Acervo de especímenes debidamente preservados, catalogados y organizados sistemáticamente, que sirve como base para investigaciones científicas y comparaciones taxonómicas.',
     },
     {
-      termino: 'Conservación Preventiva',
+      termino: 'Conservación preventiva',
       significado:
         'Conjunto de estrategias y controles ambientales indirectos (temperatura, humedad, luz, asepsia) diseñados para mitigar riesgos y prevenir el deterioro de los acervos antes de que ocurra el daño.',
     },
@@ -198,12 +198,12 @@ export default {
         'Procedimiento de aislamiento profiláctico y tratamiento térmico por congelación al que se somete todo material biológico antes de su ingreso a los depósitos para prevenir plagas.',
     },
     {
-      termino: 'Curaduría Científica',
+      termino: 'Curaduría científica',
       significado:
         'Gestión especializada que abarca el cuidado físico, mantenimiento, ordenamiento taxonómico y administración de los datos asociados a los especímenes de una colección.',
     },
     {
-      termino: '<em>Darwin Core</em>',
+      termino: 'Darwin Core',
       significado:
         'Estándar internacional de informática biológica que define un conjunto de términos y atributos normalizados para facilitar el intercambio de datos sobre biodiversidad.',
     },
@@ -213,24 +213,24 @@ export default {
         'Coleópteros de la familia Dermestidae (ej., <em>Dermestes maculatus</em>) cuyas larvas necrofágas se utilizan para la limpieza ósea o constituyen plagas destructivas en pieles secas.',
     },
     {
-      termino: 'Espécimen Tipo',
+      termino: 'Espécimen tipo',
       significado:
         'Ejemplar de referencia física sobre el cual se fundamenta la descripción científica original y el nombre de un nuevo taxón.',
     },
     {
       termino: 'Etanol',
       significado:
-        'Alcohol etílico reactivo utilizado comúnmente en concentraciones del 70% al 80% como medio de conservación química a largo plazo para colecciones húmedas.',
+        'Alcohol etílico reactivo utilizado comúnmente en concentraciones del 70 % al 80 % como medio de conservación química a largo plazo para colecciones húmedas.',
     },
     {
-      termino: 'Fijación Celular',
+      termino: 'Fijación celular',
       significado:
         'Proceso químico reactivo que detiene la autolisis de los tejidos y preserva la estructura celular mediante el uso de reactivos como el formol tamponado.',
     },
     {
-      termino: 'Formaldehído (Formol)',
+      termino: 'Formaldehído (formol)',
       significado:
-        'Gas soluble en agua (utilizado en solución acuosa al 10%) empleado como fijador celular principal, de manejo restringido por su toxicidad y carcinogenicidad (Barreiro Rodríguez et al., 1994, p. 44).',
+        'Gas soluble en agua (utilizado en solución acuosa al 10 %) empleado como fijador celular principal, de manejo restringido por su toxicidad y carcinogenicidad (Barreiro Rodríguez et al., 1994, p. 44).',
     },
     {
       termino: 'Georreferenciación',
@@ -263,7 +263,7 @@ export default {
         'Instrumento de medición utilizado para registrar de forma continua las variaciones de temperatura y humedad relativa en un depósito.',
     },
     {
-      termino: 'Trazabilidad de Datos',
+      termino: 'Trazabilidad de datos',
       significado:
         'Capacidad de rastrear el historial, ubicación, intervenciones físicas y citaciones de un espécimen desde su colecta en campo hasta su publicación digital.',
     },
