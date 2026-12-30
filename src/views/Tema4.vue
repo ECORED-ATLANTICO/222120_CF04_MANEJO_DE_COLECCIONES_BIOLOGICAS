@@ -336,13 +336,13 @@
       .col-lg-8
         .bg-audio.rounded-4.p-4.py-xl-0
           .row.align-items-center.justify-content-center
-            .col-sm-8.col-lg-8
+            .col-sm-8.col-lg-8.py-4
               h5 ¿Sabías qué?
               p A continuación, se invita a consultar el pódcast: 
               TarjetaAudio.mb-3(
-                texto="Sintonía contable: el lenguaje de los negocios"
+                texto="Cuando la conservación está en riesgo: detectar, actuar y proteger"
                 tiempo
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/222120_CF04_Podcast_02.mp3')"
                 @audio-hover="mostrarIndicadorTarjetaAudio = true")
             .col-8.col-sm-4
               figure
