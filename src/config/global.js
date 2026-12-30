@@ -326,18 +326,28 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Nombre del rol',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Diana Zuleyi Cruz Gonzáles',
+          cargo: 'Instructora G20',
+          centro: 'Centro Biotecnológico del Caribe Regional Cesar',
         },
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Nombre del rol',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Margarita Inés Viloria Villegas',
+          cargo: 'Profesional G04',
+          centro: 'Centro Biotecnológico del Caribe Regional Cesar',
         },
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Nombre del rol',
+          nombre: 'Jhon Cesar Neita',
+          cargo: 'Curador',
+          centro: 'Instituto Alexander Von Humboldt',
+        },
+        {
+          nombre: 'Daniel Jara Hurtado',
+          cargo: 'Curador',
+          centro: 'Instituto Alexander Von Humboldt',
+        },
+        {
+          nombre: 'Jair Coll Gallardo',
+          cargo: 'Evaluador Instruccional ',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
@@ -346,8 +356,8 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Diseñador de contenidos',
+          nombre: 'Carmen Alicia Martínez Torres',
+          cargo: 'Diseñadora de contenidos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
@@ -356,14 +366,34 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Alexander Rafael Acosta Bedoya',
-          cargo: 'Animador y productor audiovisual',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Zuleidy María Ruiz Torres',
+          cargo: 'Guionista',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila ',
         },
         {
-          nombre: 'Nelson Iván Vera Briceño',
+          nombre: 'Juan Felipe Cuenca Chacón',
+          cargo: 'Guionista',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'María Carolina Tamayo López',
+          cargo: 'Locutora',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'German Acosta Ramo',
+          cargo: 'Locutor',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'José Eduardo Solano Rivero',
           cargo: 'Animador y productor audiovisual',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
         },
       ],
     },
@@ -371,22 +401,17 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: 'Luz Karime Amaya Cabra',
-          cargo: 'Evaluador de contenidos inclusivos y accesibles',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
-        },
-        {
           nombre: 'Laura Daniela Burgos Rueda',
-          cargo: 'Evaluador de contenidos inclusivos y accesibles',
+          cargo: 'Evaluadora de contenidos inclusivos y accesibles',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico ',
+        },
+        {
+          nombre: 'Luz Karime Amaya Cabra',
+          cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Jonathan Adié Villafañe',
-          cargo: 'Validador y vinculador de recursos educativos digitales',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
-        },
-        {
-          nombre: 'Karine Isabel Ospino Fritz',
+          nombre: 'Luis Gabriel Urueta',
           cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
